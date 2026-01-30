@@ -1,0 +1,2562 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./Image/shopping-bag-icon.png"
+      type="image/x-icon"
+    />
+    <title>SB-Shop Camera</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- ******** header Start ******  -->
+    <header id="header">
+      <!-- navbar start-->
+      <nav class="navbar navbar-expand-md bg-white navbar-light">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="./Image/shopping-bag-icon.png" alt="" />
+            SB-Shop Camera
+          </a>
+
+          <div class="order-lg-2 nav-btns">
+            <button type="button" class="btn position-relative">
+              <i class="fa fa-shopping-cart"></i>
+              <span
+                class="position-absolute top-0 start-100 translate-middle badge bg-primary"
+                >5</span
+              >
+            </button>
+            <button type="button" class="btn position-relative">
+              <i class="fa fa-heart"></i>
+              <span
+                class="position-absolute top-0 start-100 translate-middle badge bg-primary"
+                >2</span
+              >
+            </button>
+            <button type="button" class="btn position-relative">
+              <i class="fa fa-search"></i>
+            </button>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="collapsibleNavbar"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">Product</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./about.html"
+                  >about us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./contact.html"
+                  >Contact us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- navbar end-->
+    </header>
+
+    <section class="mb-5 ">
+      <div
+        class="product-bg text-center text-light d-flex flex-column justify-content-center align-items-center"
+      >
+        <h3>Get in Touch with us</h3>
+        <h2>All Product</h2>
+        <div class="lone">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <p class="text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae,
+          praesentium aut sunt perferendis animi quas sapiente nesciunt delectus
+          molestias dolorum ratione, quidem suscipit rem eum esse, nihil quod
+          voluptatibus laboriosam.
+        </p>
+      </div>
+
+      <!-- Category content start -->
+      <div class="container Category-content">
+        <h2 id="product" class="text-center mb-5 mt-5 ">
+            <span class="border-start border-4 border-danger ps-4 text-uppercase">Category</span>
+        </h2> 
+        <div class="row p-0 m-0">
+          <div class="col-lg-6 p-0 pb-2">
+            <div class="row p-0 m-0">
+              <div class="col-12 Category-data mb-2 ps-lg-0 ">
+                <div class="cate-img card">
+                  <img class="" 
+                    src="./Image/category-1.jpg"
+                    alt=""
+                  />
+                  <div class="description text-light">
+                    <h3>Panasonic</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio incidunt </p>
+                  </div>
+                  <div class="opacity"></div>
+                </div>
+              </div>
+              <div class="col-12 Category-data ps-lg-0 ">
+                <div class="cate-img card">
+                  <img
+                    src="./Image/category-2.jpg"
+                    alt=""
+                  />
+                  <div class="description">
+                    <h3>Panasonic Lumix DC-G9 </h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio incidunt </p>
+                  </div>
+                  <div class="opacity"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 Category-data p-0">
+            <div class="cate-img card">
+              <img
+                class="cate-big"
+                src="./Image/category-3.jpg"
+                alt=""
+              />
+              <div class="description">
+                <h3>LUMIX</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio incidunt </p>
+              </div>
+              <div class="opacity-big"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Category content end -->
+
+      <!-- Product content start -->
+      <div class="container mt-5">
+        <h2 id="product" class="text-center mb-5 mt-5">
+          <span class="border-start border-4 border-danger ps-4">ALL PRODUCTS</span>
+        </h2>
+
+        <ul
+          class="nav nav-pills mb-3 button-group d-flex align-items-center justify-content-center mt-4"
+          id="pills-tab"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="active nav-link btn btn-outline-danger m-2 ps-4 pe-4 rounded-5"
+              id="pills-home-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#pills-home"
+              type="button"
+              role="tab"
+              aria-controls="pills-home"
+              aria-selected="true"
+            >
+              Panasonic
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="btn nav-link btn-outline-danger m-2 ps-4 pe-4 rounded-5"
+              id="pills-profile-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#pills-profile"
+              type="button"
+              role="tab"
+              aria-controls="pills-profile"
+              aria-selected="false"
+            >
+              Canon
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="btn nav-link btn-outline-danger m-2 ps-4 pe-4 rounded-5"
+              id="pills-contact-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#pills-contact"
+              type="button"
+              role="tab"
+              aria-controls="pills-contact"
+              aria-selected="false"
+            >
+              Nikon
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="btn nav-link btn-outline-danger m-2 ps-4 pe-4 rounded-5"
+              id="pills-disabled-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#pills-disabled"
+              type="button"
+              role="tab"
+              aria-controls="pills-disabled"
+              aria-selected="false"
+            >
+              Sony
+            </button>
+          </li>
+        </ul>
+        <!-- Product start -->
+        <div class="tab-content" id="pills-tabContent">
+          <div
+            class="tab-pane fade show active"
+            id="pills-home"
+            role="tabpanel"
+            aria-labelledby="pills-home-tab"
+            tabindex="0"
+          >
+            <div class="row gallery">
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number4"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_7.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Camera for YouTube
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 199.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number5"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_5.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Yatao Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 169.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number6"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_4.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 99.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number7"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_2.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">4K Webcam</h6>
+                  <h6 class="text-center fw-bold pt-1">$ 22.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number8"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_8.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Canon PowerShot V10
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 399.00</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number4"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_7.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Camera for YouTube
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 199.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number5"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_5.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Yatao Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 169.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number6"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_4.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 99.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number7"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_2.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">4K Webcam</h6>
+                  <h6 class="text-center fw-bold pt-1">$ 22.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number8"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_8.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Canon PowerShot V10
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 399.00</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number4"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_7.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Camera for YouTube
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 199.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number5"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_5.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Yatao Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 169.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number6"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_4.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 99.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number7"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_2.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">4K Webcam</h6>
+                  <h6 class="text-center fw-bold pt-1">$ 22.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number8"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_8.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Canon PowerShot V10
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 399.00</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-profile"
+            role="tabpanel"
+            aria-labelledby="pills-profile-tab"
+            tabindex="0"
+          >
+            <div class="row gallery">
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-contact"
+            role="tabpanel"
+            aria-labelledby="pills-contact-tab"
+            tabindex="0"
+          >
+            <div class="row gellery">
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number4"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_7.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Camera for YouTube
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 199.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number5"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_5.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Yatao Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 169.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-disabled"
+            role="tabpanel"
+            aria-labelledby="pills-disabled-tab"
+            tabindex="0"
+          >
+            <div class="row gallery">
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number6"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_4.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 99.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number7"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_2.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">4K Webcam</h6>
+                  <h6 class="text-center fw-bold pt-1">$ 22.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number8"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_8.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Canon PowerShot V10
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 399.00</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#viewProduct"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_1.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    5K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    href=""
+                    data-bs-toggle="modal"
+                    data-bs-target="#number2"
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_3_.webp"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    4K Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 79.99</h6>
+                </div>
+              </div>
+
+              <div
+                class="product col-12 col-sm-6 col-md-4 col-lg-3 mb-4 text-center mt-3"
+              >
+                <div class="image">
+                  <a
+                    data-bs-toggle="modal"
+                    data-bs-target="#number3"
+                    href=""
+                    class="img-wrapper"
+                  >
+                    <img
+                      src="./Image/product_6.jpg"
+                      alt=""
+                      class="img-fluid inner-img"
+                    />
+                  </a>
+                </div>
+                <div class="">
+                  <div class="star-block text-center pt-4">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                  </div>
+                  <h6 class="text-center fw- text-dark pt-2">
+                    Saneen Digital Camera
+                  </h6>
+                  <h6 class="text-center fw-bold pt-1">$ 119.99</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product end -->
+
+        <!-- Modal start -->
+        <div class="modal fade  " id="viewProduct" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal" src="./Image/product_1.webp" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3 ">
+                                <h4>5K Digital Camera</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 79.99</span> for sale</p>
+                                <p>5K Digital Camera, 64MP Cameras for Photography with 6X Optical Zoom & Autofocus, WiFi Vlogging Camera for YouTube Video, Dual-Lens, 2 Batteries, 64GB Card & Flash, Best Cameras for Content Creators... Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus unde omnis autem expli....</p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>     
+        <div class="modal fade  " id="number2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_3_.webp" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>4K Digital Camera</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 79.99</span> for sale</p>
+                                  <p>
+                                    4K Digital Camera for Photography, 64MP Vlogging Camera for YouTube with 3" 180° Flip Screen, 18X Digital Zoom Point and Shoot Camara with 32GB Micro SD Card for Beginner (Black)...
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates amet pariatur velit reicien....                                 </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_6.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>Saneen Digital Camera</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 119.99</span> for sale</p>
+                                <p>
+                                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia necessitatibus fuga labore assumenda accusantium perferendis architecto ad, reiciendis placeat consectetur fugit dignissimos, totam et magni eaque fugiat velit eligendi? Provident.
+                                  Saneen Digital Camera, 4k Cameras for Photography & Video, 64M....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_7.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>Camera for YouTube</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 199.99</span> for sale</p>
+                                <p>
+                                    4k Digital Cameras for Photography, 48MP Video/Vlogging Camera for YouTube, Vlogger Kit, Content Creator Kit-Microphone & Remote Control Tripod Grip, Travel Camera with Wide-Angle & Macro len...
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus aperiam officia quasi facer....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_5.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>Yatao Digital Camera</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 169.99</span> for sale</p>
+                                <p>
+                                    Yatao Digital Camera for Photography and Vlogging, 6K 64MP with Flip Screen, Wide-Angle Lens, Microphone, Card Reader, 64GB TF Card, Compact Photo WiFi Camera for YouTube Travel, Beginners (Black)...
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, perferendis beatae ....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number6" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_4.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>5K Digital Camera</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 99.99</span> for sale</p>
+                                <p>
+                                    5K Digital Camera, 64MP Cameras for Photography with 6X Optical Zoom & Autofocus, WiFi Vlogging Camera for YouTube Video, Dual-Lens, 2 Batteries, 64GB Card & Flash, Best Cameras for Content Creators...
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus unde omnis autem expli....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number7" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal " src="./Image/product_2.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>4K Webcam</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 22.99</span> for sale</p>
+                                <p>
+                                    4K Webcam for PC, PDAF/CDAF Autofocus, 1080P@60FPS, 79° FOV, Low Distortion, 2 Noise Reduction Mics, Privacy Cover, USB Plug&Play, PC Camera for Skype, Teams, Online Meetings, Streaming, NewEye 62... 
+                                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro voluptate amet obcaeca....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade  " id="number8" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered ">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary">
+                        <h1 class="modal-title fs-5 ms-5 " id="exampleModalLabel">Product Detail</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0 p-0">
+                            <div class="col-lg-6 col-sm-6 col-md-6 d-flex justify-content-center align-items-center">
+                                <img class="img-modal w-50" src="./Image/product_8.jpg" alt="">
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-md-6 pt-3">
+                                <h4>Canon PowerShot V10</h4>
+                                <hr>
+                                <p><span class="badge bg-success ">$ 399.00</span> for sale</p>
+                                <p>
+                                    Canon PowerShot V10 Camera, Content Creator Compact Vlog Camera, Fixed 19mm Wide-Angle Lens, 4K Video, Face Detection, Built-in Microphone, Live Streaming, Vlogging, Built-in Stand, Silver...
+                                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero tenetur quaerat blanditiis....
+                                </p>
+
+                                <div class="qty-control my-3 ">
+                                    <button class="border-0 bg-danger text-light ">-</button>
+                                    <input type="text" style="width: 50px; " value="1" readonly>
+                                    <button class="border-0 bg-success text-light ">+</button>
+                                </div>
+
+                                <button class="btn btn-primary">Add to Cart</button>
+                                <ul class="list-unstyled d-flex p-0 mt-4">
+                                  <li>
+                                    <a target="_blank" href="https://web.facebook.com/sombath.khmer.52" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-facebook me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a href="" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-twitter me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://www.instagram.com/oscar_esb2/" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-instagram me-2"></i>
+                                    </a>
+                                  </li>
+                                  <li>
+                                    <a target="_blank" href="https://t.me/+855972808465" class="text-primary text-decoration-none fs-4 me-4">
+                                      <i class="bi bi-telegram me-2"></i>
+                                    </a>
+                                  </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal end -->
+      </div>
+      <!-- Product content end -->
+    </section>
+
+    
+
+    <!-- ******** Footer Start ******  -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+      <div class="container">
+        <div class="row text-white g-4">
+          <div class="col-md-6 col-lg-3">
+            <a
+              class="text-uppercase text-decoration-none brand text-white"
+              href="index.html"
+              >Attire</a
+            >
+            <p class="text-light opacity-50 mt-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam
+              reiciendis, repellendus possimus quisquam rerum officiis iste
+              doloremque tempore sapiente? Facere corrupti accusantium laborum
+              magnam culpa vero, sed voluptate ea autem.
+            </p>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light">Links</h5>
+            <ul class="list-unstyled">
+              <li class="my-3">
+                <a
+                  href="#header"
+                  class="text-decoration-none opacity-50 text-light"
+                >
+                  <i class="bi bi-chevron-right"></i> Home</a
+                >
+              </li>
+              <li class="my-3">
+                <a
+                  href="#product"
+                  class="text-decoration-none opacity-50 text-light"
+                >
+                  <i class="bi bi-chevron-right"></i> Product</a
+                >
+              </li>
+              <li class="my-3">
+                <a
+                  href="#blog"
+                  class="text-decoration-none opacity-50 text-light"
+                >
+                  <i class="bi bi-chevron-right"></i> Blog</a
+                >
+              </li>
+              <li class="my-3">
+                <a
+                  href="#about"
+                  class="text-decoration-none opacity-50 text-light"
+                >
+                  <i class="bi bi-chevron-right"></i> About Us</a
+                >
+              </li>
+              <li class="my-3">
+                <a
+                  href="./contact.html"
+                  class="text-decoration-none opacity-50 text-light"
+                >
+                  <i class="bi bi-chevron-right"></i> Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light">Contact Us</h5>
+            <div
+              class="d-flex justify-content-start align-items-start my-2 mt-3"
+            >
+              <i class="bi opacity-50 bi-geo-alt me-2"></i>
+              <p class="text-light opacity-50">123 Street, City, Country</p>
+            </div>
+            <div class="d-flex justify-content-start align-items-start my-2">
+              <i class="bi opacity-50 bi-telephone me-2"></i>
+              <a
+                href="tel:+85569533908"
+                class="text-light opacity-50 text-decoration-none"
+                ><p>+855 69 533 908</p></a
+              >
+            </div>
+            <div class="d-flex justify-content-start align-items-start my-2">
+              <i class="bi opacity-50 bi-envelope me-2"></i>
+              <a
+                href="mailto:sbath5261@gmail.com"
+                class="text-light opacity-50 text-decoration-none"
+                >sbath5261@gmail.com</a
+              >
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light">Follow Us</h5>
+            <div>
+              <ul class="list-unstyled d-flex mt-3">
+                <li>
+                  <a
+                    target="_blank"
+                    href="https://web.facebook.com/sombath.khmer.52"
+                    class="text-white text-decoration-none opacity-50 fs-4 me-4"
+                  >
+                    <i class="bi opacity-50 bi-facebook me-2"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-white text-decoration-none opacity-50 fs-4 me-4"
+                  >
+                    <i class="bi opacity-50 bi-twitter me-2"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    target="_blank"
+                    href="https://www.instagram.com/oscar_esb2/"
+                    class="text-white text-decoration-none opacity-50 fs-4 me-4"
+                  >
+                    <i class="bi opacity-50 bi-instagram me-2"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    target="_blank"
+                    href="https://t.me/+855972808465"
+                    class="text-white text-decoration-none opacity-50 fs-4 me-4"
+                  >
+                    <i class="bi opacity-50 bi-telegram me-2"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <hr class="bg-light my-4" />
+          <p class="text-light opacity-50">
+            © 2023 Attire. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
